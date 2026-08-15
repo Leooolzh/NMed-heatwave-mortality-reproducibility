@@ -1,0 +1,32 @@
+"Climate_zone","Province","City","TE_log_RR","SE_TE","RR","CI_low","CI_high","Weight_fixed_percent","Weight_random_percent"
+"Humid monsoon climate with cold winters","Heilongjiang","Harbin",0.095,0.028,1.1,1.04,1.16,62.8,62.8
+"Humid monsoon climate with cold winters","Jilin","Changchun",0.095,0.055,1.1,0.99,1.23,15.9,15.9
+"Humid monsoon climate with cold winters","Liaoning","Shenyang",0.068,0.048,1.07,0.97,1.18,21.3,21.3
+"Semi-arid monsoon climate","Beijing","Beijing",0.131,0.018,1.14,1.1,1.18,50.9,20.6
+"Semi-arid monsoon climate","Hebei","Shijiazhuang",0.049,0.134,1.05,0.81,1.37,0.9,4.7
+"Semi-arid monsoon climate","Henan","Zhengzhou",0.215,0.066,1.24,1.09,1.41,3.8,11.6
+"Semi-arid monsoon climate","Shandong","Jinan",0.293,0.048,1.34,1.22,1.47,7.2,15
+"Semi-arid monsoon climate","Shanxi","Taiyuan",-0.031,0.05,0.97,0.88,1.07,6.6,14.5
+"Semi-arid monsoon climate","Shaanxi","Xi'an",0.122,0.052,1.13,1.02,1.25,6.1,14.1
+"Semi-arid monsoon climate","Tianjin","Tianjin",0.174,0.026,1.19,1.13,1.25,24.6,19.4
+"North subtropical monsoon climate","Anhui","Hefei",0.207,0.048,1.23,1.12,1.35,8.5,18.7
+"North subtropical monsoon climate","Hubei","Wuhan",0.131,0.049,1.14,1.04,1.25,8,18.5
+"North subtropical monsoon climate","Jiangsu","Nanjing",0.122,0.025,1.13,1.08,1.19,31.4,21.6
+"North subtropical monsoon climate","Shanghai","Shanghai",-0.041,0.021,0.96,0.92,1,42.5,22
+"North subtropical monsoon climate","Zhejiang","Hangzhou",0.03,0.045,1.03,0.94,1.12,9.6,19.1
+"Mid subtropical monsoon climate","Guizhou","Guiyang",0.068,0.097,1.07,0.89,1.29,5.4,13.1
+"Mid subtropical monsoon climate","Hunan","Changsha",0.113,0.034,1.12,1.05,1.2,43.6,28.8
+"Mid subtropical monsoon climate","Jiangxi","Nanchang",0.104,0.12,1.11,0.88,1.41,3.5,9.7
+"Mid subtropical monsoon climate","Yunnan","Kunming",-0.01,0.039,0.99,0.92,1.07,34.1,27.5
+"Mid subtropical monsoon climate","Chongqing","Chongqing",-0.094,0.061,0.91,0.81,1.03,13.5,20.9
+"South subtropical monsoon climate","Fujian","Fuzhou",0.199,0.096,1.22,1.01,1.47,9,18.9
+"South subtropical monsoon climate","Guangdong","Guangzhou",-0.051,0.046,0.95,0.87,1.04,39.6,31.7
+"South subtropical monsoon climate","Guangxi","Nanning",0.113,0.043,1.12,1.03,1.22,44,32.3
+"South subtropical monsoon climate","Hainan","Haikou",0.03,0.106,1.03,0.84,1.27,7.4,17.1
+"Arid and semi-arid continental climate","Gansu","Lanzhou",0.174,0.166,1.19,0.86,1.65,7,7
+"Arid and semi-arid continental climate","Inner Mongolia","Hohhot",0.104,0.091,1.11,0.93,1.33,23.3,23.3
+"Arid and semi-arid continental climate","Ningxia","Yinchuan",0.039,0.078,1.04,0.89,1.21,31.7,31.7
+"Arid and semi-arid continental climate","Xinjiang","Urumqi",0.191,0.072,1.21,1.05,1.39,38,38
+"Plateau climate","Qinghai","Xining",-0.03,0.063,0.97,0.86,1.1,12.5,21.9
+"Plateau climate","Sichuan","Chengdu",0.068,0.024,1.07,1.02,1.12,86.4,75.8
+"Plateau climate","Tibet","Lhasa",-0.051,0.211,0.95,0.63,1.44,1.1,2.3

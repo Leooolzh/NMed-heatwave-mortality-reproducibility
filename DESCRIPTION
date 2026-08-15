@@ -1,0 +1,44 @@
+Package: NCLIMHeatwaveMortalityAttribution
+Type: Project
+Title: Reproducibility Materials for National CO2 Source Attribution of Heatwave-Related Mortality in China
+Version: 1.1.0
+Authors@R: c(
+    person("Zehua", "Liu", role = "aut"),
+    person("Xin", "Liu", role = "aut"),
+    person("Liangliang", "Cheng", role = "aut"),
+    person("Xiaolong", "Chen", role = "aut"),
+    person("Wenxia", "Zhang", role = "aut"),
+    person("Miao", "Zhou", role = "aut"),
+    person("Dan", "Tong", role = "aut"),
+    person("Xuejie", "Gao", role = "aut"),
+    person("Tianjun", "Zhou", role = c("aut", "cre"),
+    person("Cunrui", "Huang", role = c("aut", "cre"), email = "huangcunrui@tsinghua.edu.cn")
+  )
+Description: Organized R scripts, reviewer-facing diagnostics, source data,
+    and quality-control checks for the manuscript 'Attributing Heatwave-related
+    Mortality to National CO2 Emissions: Evidence from China'. The repository
+    supports a reviewer reproduction workflow using included processed data
+    and China map files, plus a full pipeline
+    requiring external climate, demographic, and prepared mortality-rate inputs.
+License: file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.2
+Depends: R (>= 4.2.0)
+Imports:
+    countrycode,
+    dplyr,
+    ggplot2,
+    ggspatial,
+    ncdf4,
+    openxlsx,
+    patchwork,
+    readxl,
+    rnaturalearth,
+    rnaturalearthdata,
+    scales,
+    sf,
+    stringr,
+    tidyr,
+    treemapify
+Suggests:
+    renv

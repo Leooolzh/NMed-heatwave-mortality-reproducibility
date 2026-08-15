@@ -1,0 +1,13 @@
+file,kind,dimensions,variables
+CumCO2_Emission_unit_1000GtCO2_1850-2023.txt,text,174,
+GSAT_change_of_1850-2023_relative_to_1850-1899.txt,text,174,
+heatwave_day_avg_China_1981-2020.txt,text,40,
+co2-related_heatwave_day_avg_China_1981-2020.txt,text,40,
+co2-related_heatwave_day_lower_China_1981-2020.txt,text,40,
+co2-related_heatwave_day_upper_China_1981-2020.txt,text,40,
+Trend_of_co2-related_heatwave_day_1981-2020.nc,NetCDF,lat=161; lon=281,rc
+Trend_of_heatwave_day_CN05.1_1981-2020.nc,NetCDF,lat=161; lon=281,rc
+heatwave_day_per_1000GtCO2_1981-2020.nc,NetCDF,lat=161; lon=281,rc
+mean_state_co2-related_heatwave_day_1981-2020.nc,NetCDF,lat=161; lon=281,hwd_mean
+mean_state_heatwave_day_CN05.1_1981-2020.nc,NetCDF,lat=161; lon=281,hwd_mean
+scaled_pattern_heatwave_day_CN05.1_1981-2020.nc,NetCDF,lat=161; lon=281,rc

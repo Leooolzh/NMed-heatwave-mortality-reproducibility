@@ -1,0 +1,43 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+renv/library/
+renv/staging/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Restricted/raw data: keep only instructions
+/data/raw/**/*
+!/data/raw/README.md
+/data/private/**/*
+!/data/private/README.md
+
+# Generated outputs
+/results/*.xlsx
+/results/*.csv
+/results/*.txt
+/results/figures/*
+/results/tables/*
+/results/source_data/*
+/results/checks/*
+/results/intermediate/*
+!/results/figures/.gitkeep
+!/results/tables/.gitkeep
+!/results/source_data/.gitkeep
+!/results/checks/.gitkeep
+!/results/intermediate/.gitkeep
+
+# Temporary files
+*.tmp
+*.bak
+~$*
+
+# Reviewer-facing generated source data and tables
+!/results/source_data/
+!/results/source_data/**
+!/results/tables/
+!/results/tables/**

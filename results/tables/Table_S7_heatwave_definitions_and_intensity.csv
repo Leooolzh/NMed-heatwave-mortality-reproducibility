@@ -1,0 +1,4 @@
+"Definition","Threshold","Minimum_duration","Local_climate_reference","Short_term_acclimatization","Intensity_information","Role_in_present_study"
+"China Meteorological Administration","Daily maximum temperature >=35 degrees C",">=3 days","No","No","Absolute temperature threshold","Comparison in Chen et al."
+"Excess Heat Factor","EHF > 0",">=3 days","Yes","Yes: previous 30-day temperature","Three-day heat intensity and acclimatization components","Comparison in Chen et al."
+"Health-related definition used in this study","Daily maximum temperature >= local 92.5th percentile",">=3 days","Yes","Not explicitly","Selected after comparing five intensity thresholds and three durations","Primary health-related heatwave definition"

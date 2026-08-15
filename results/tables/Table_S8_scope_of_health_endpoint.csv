@@ -1,0 +1,6 @@
+"Quantity","Included","Interpretation"
+"Heatwave-related mortality","Yes","Primary endpoint estimated using a health-related heatwave definition and average heatwave-day RR"
+"Total heat-related mortality from the continuous temperature distribution","No","Different endpoint requiring a continuous nonlinear temperature-mortality function"
+"Cold-related mortality","No","Outside the warm-season heatwave endpoint"
+"Net annual temperature-related mortality","No","Cannot be inferred without both heat- and cold-related mortality"
+"Time-varying adaptation and vulnerability","No","Fixed RR is applied over 1981-2020 and is stated as a limitation"

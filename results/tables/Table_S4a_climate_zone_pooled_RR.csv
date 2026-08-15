@@ -1,0 +1,8 @@
+"Climate_zone","Provincial_capital_cities","Fixed_RR","Fixed_low","Fixed_high","Random_RR","Random_low","Random_high","I2_percent","Tau2","Heterogeneity_p","Selected_model","Assigned_RR","Assigned_low","Assigned_high"
+"Humid monsoon climate with cold winters","Harbin; Changchun; Shenyang",1.09,1.05,1.14,1.09,1.05,1.14,0,0,"0.88","Fixed effect",1.09,1.05,1.14
+"Semi-arid monsoon climate","Beijing; Shijiazhuang; Zhengzhou; Jinan; Taiyuan; Xi'an; Tianjin",1.16,1.13,1.18,1.16,1.08,1.23,77,0.0048,"<0.01","Random effects",1.16,1.08,1.23
+"North subtropical monsoon climate","Hefei; Wuhan; Nanjing; Shanghai; Hangzhou",1.05,1.03,1.08,1.09,0.99,1.2,90,0.0101,"<0.01","Random effects",1.09,0.99,1.2
+"Mid subtropical monsoon climate","Guiyang; Changsha; Nanchang; Kunming; Chongqing",1.04,1,1.09,1.03,0.94,1.12,65,0.0056,"0.02","Random effects",1.03,0.94,1.12
+"South subtropical monsoon climate","Fuzhou; Guangzhou; Nanning; Haikou",1.05,0.99,1.11,1.07,0.95,1.19,69,0.0085,"0.02","Random effects",1.07,0.95,1.19
+"Arid and semi-arid continental climate","Lanzhou; Hohhot; Yinchuan; Urumqi",1.13,1.04,1.23,1.13,1.04,1.23,0,0,"0.54","Fixed effect",1.13,1.04,1.23
+"Plateau climate","Xining; Chengdu; Lhasa",1.06,1.01,1.1,1.04,0.98,1.11,16,0.0008,"0.30","Fixed effect",1.06,1.01,1.1

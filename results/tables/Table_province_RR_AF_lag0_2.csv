@@ -1,0 +1,32 @@
+"province","province_english","region","climate_zone","RR","RR_low","RR_high","HR","lower","higher"
+"黑龙江省","Heilongjiang","Northeast China","Humid monsoon climate with cold winters",1.09,1.05,1.14,0.0825688073394496,0.0476190476190477,0.12280701754386
+"吉林省","Jilin","Northeast China","Humid monsoon climate with cold winters",1.09,1.05,1.14,0.0825688073394496,0.0476190476190477,0.12280701754386
+"辽宁省","Liaoning","Northeast China","Humid monsoon climate with cold winters",1.09,1.05,1.14,0.0825688073394496,0.0476190476190477,0.12280701754386
+"北京市","Beijing","North China","Semi-arid monsoon climate",1.16,1.08,1.23,0.137931034482759,0.0740740740740741,0.186991869918699
+"河北省","Hebei","North China","Semi-arid monsoon climate",1.16,1.08,1.23,0.137931034482759,0.0740740740740741,0.186991869918699
+"河南省","Henan","Central China","Semi-arid monsoon climate",1.16,1.08,1.23,0.137931034482759,0.0740740740740741,0.186991869918699
+"山东省","Shandong","East China","Semi-arid monsoon climate",1.16,1.08,1.23,0.137931034482759,0.0740740740740741,0.186991869918699
+"山西省","Shanxi","North China","Semi-arid monsoon climate",1.16,1.08,1.23,0.137931034482759,0.0740740740740741,0.186991869918699
+"陕西省","Shaanxi","Northwest China","Semi-arid monsoon climate",1.16,1.08,1.23,0.137931034482759,0.0740740740740741,0.186991869918699
+"天津市","Tianjin","North China","Semi-arid monsoon climate",1.16,1.08,1.23,0.137931034482759,0.0740740740740741,0.186991869918699
+"安徽省","Anhui","East China","North subtropical monsoon climate",1.09,1,1.2,0.0825688073394496,0,0.166666666666667
+"湖北省","Hubei","Central China","North subtropical monsoon climate",1.09,1,1.2,0.0825688073394496,0,0.166666666666667
+"江苏省","Jiangsu","East China","North subtropical monsoon climate",1.09,1,1.2,0.0825688073394496,0,0.166666666666667
+"上海市","Shanghai","East China","North subtropical monsoon climate",1.09,1,1.2,0.0825688073394496,0,0.166666666666667
+"浙江省","Zhejiang","East China","North subtropical monsoon climate",1.09,1,1.2,0.0825688073394496,0,0.166666666666667
+"贵州省","Guizhou","Southwest China","Mid subtropical monsoon climate",1.03,1,1.12,0.029126213592233,0,0.107142857142857
+"湖南省","Hunan","Central China","Mid subtropical monsoon climate",1.03,1,1.12,0.029126213592233,0,0.107142857142857
+"江西省","Jiangxi","East China","Mid subtropical monsoon climate",1.03,1,1.12,0.029126213592233,0,0.107142857142857
+"云南省","Yunnan","Southwest China","Mid subtropical monsoon climate",1.03,1,1.12,0.029126213592233,0,0.107142857142857
+"重庆市","Chongqing","Southwest China","Mid subtropical monsoon climate",1.03,1,1.12,0.029126213592233,0,0.107142857142857
+"福建省","Fujian","East China","South subtropical monsoon climate",1.07,1,1.19,0.0654205607476636,0,0.159663865546218
+"广东省","Guangdong","South China","South subtropical monsoon climate",1.07,1,1.19,0.0654205607476636,0,0.159663865546218
+"广西壮族自治区","Guangxi","South China","South subtropical monsoon climate",1.07,1,1.19,0.0654205607476636,0,0.159663865546218
+"海南省","Hainan","South China","South subtropical monsoon climate",1.07,1,1.19,0.0654205607476636,0,0.159663865546218
+"甘肃省","Gansu","Northwest China","Arid and semi-arid continental climate",1.13,1.04,1.23,0.115044247787611,0.0384615384615385,0.186991869918699
+"内蒙古自治区","Inner Mongolia","North China","Arid and semi-arid continental climate",1.13,1.04,1.23,0.115044247787611,0.0384615384615385,0.186991869918699
+"宁夏回族自治区","Ningxia","Northwest China","Arid and semi-arid continental climate",1.13,1.04,1.23,0.115044247787611,0.0384615384615385,0.186991869918699
+"新疆维吾尔自治区","Xinjiang","Northwest China","Arid and semi-arid continental climate",1.13,1.04,1.23,0.115044247787611,0.0384615384615385,0.186991869918699
+"青海省","Qinghai","Northwest China","Plateau climate",1.06,1.01,1.1,0.0566037735849057,0.00990099009900991,0.090909090909091
+"四川省","Sichuan","Southwest China","Plateau climate",1.06,1.01,1.1,0.0566037735849057,0.00990099009900991,0.090909090909091
+"西藏自治区","Tibet","Southwest China","Plateau climate",1.06,1.01,1.1,0.0566037735849057,0.00990099009900991,0.090909090909091

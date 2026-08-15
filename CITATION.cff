@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite both the manuscript and this software release when using these materials."
+title: "Reproducibility materials for Attributing Heatwave-related Mortality to National CO2 Emissions: Evidence from China"
+type: software
+version: 1.0.0
+date-released: 2026-08-05
+authors:
+  - family-names: Liu
+    given-names: Zehua
+  - family-names: Liu
+    given-names: Xin
+  - family-names: Cheng
+    given-names: Liangliang
+  - family-names: Chen
+    given-names: Xiaolong
+  - family-names: Zhang
+    given-names: Wenxia
+  - family-names: Zhou
+    given-names: Miao
+  - family-names: Tong
+    given-names: Dan
+  - family-names: Gao
+    given-names: Xuejie
+  - family-names: Zhou
+    given-names: Tianjun
+  - family-names: Huang
+    given-names: Cunrui
+    email: huangcunrui@tsinghua.edu.cn
+license: MIT

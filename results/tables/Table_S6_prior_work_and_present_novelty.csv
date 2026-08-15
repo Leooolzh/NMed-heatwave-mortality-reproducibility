@@ -1,0 +1,7 @@
+"Component","Source","Status_in_present_study","Description"
+"Heatwave definition selection","Yang et al. (2019)","Adopted","15 candidate intensity-duration definitions; HW05 selected by Q-AIC"
+"City-specific heatwave-mortality RRs","Yang et al. (2019) and collaborators","Adopted","31-city exposure-response evidence"
+"Climate-zone pooling and gridded RR assignment","Chen et al. (2022)","Adapted","Seven-zone meta-analysis and grid matching"
+"National gridded HWD and mortality burden, 1981-2020","Chen et al. (2022), recalculated for the present study","Adapted and recalculated","CN05.1, gridded population and mortality inputs"
+"Cumulative emissions to GSAT to HWD attribution","Present study and IAP collaborators","New","TCRE and pattern-scaling chain"
+"Emitter-specific contribution to Chinese heatwave mortality","Present study","New","End-to-end source attribution"

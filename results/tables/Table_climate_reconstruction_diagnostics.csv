@@ -1,0 +1,11 @@
+"diagnostic","value"
+"Temporal Pearson r: observed versus reconstructed national HWD",0.751304381120449
+"Temporal R-squared: observed versus reconstructed national HWD",0.564458273090781
+"Mean-state spatial Pearson r",0.999342476699632
+"Mean-state spatial RMSE",0.145719150894084
+"Mean-state spatial bias (reconstructed - observed)",-0.11470097133717
+"Trend spatial Pearson r",0.996873284789385
+"Trend spatial RMSE",0.0666861596857059
+"Trend spatial bias (reconstructed - observed)",-0.0580963579499311
+"Area-weighted HWD response per 1000 Gt CO2",5.64935293669913
+"Area-weighted HWD-GSAT scaling coefficient",12.4024474928876

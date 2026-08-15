@@ -1,0 +1,14 @@
+"Model_specification","Lag0_RR","Lag0_low","Lag0_high","Lag0_2_RR","Lag0_2_low","Lag0_2_high","Lag0_10_RR","Lag0_10_low","Lag0_10_high"
+"Main model",1.06,1.03,1.09,1.09,1.05,1.13,1.1,1.05,1.15
+"Relative humidity df = 4",1.06,1.03,1.08,1.09,1.05,1.12,1.1,1.05,1.15
+"Relative humidity df = 6",1.06,1.03,1.09,1.09,1.06,1.13,1.1,1.05,1.15
+"Relative humidity maximum lag = 14 days",1.06,1.03,1.09,1.09,1.06,1.13,1.11,1.06,1.16
+"Relative humidity maximum lag = 21 days",1.06,1.04,1.09,1.09,1.06,1.13,1.1,1.05,1.14
+"Air pressure df = 4",1.06,1.03,1.09,1.09,1.06,1.13,1.1,1.05,1.15
+"Air pressure df = 6",1.06,1.03,1.08,1.09,1.05,1.12,1.1,1.05,1.15
+"Air pressure maximum lag = 14 days",1.06,1.03,1.09,1.09,1.06,1.13,1.1,1.05,1.15
+"Air pressure maximum lag = 21 days",1.06,1.04,1.09,1.09,1.06,1.13,1.1,1.04,1.16
+"Seasonal time df = 5",1.06,1.03,1.09,1.09,1.05,1.13,1.1,1.05,1.15
+"Seasonal time df = 7",1.05,1.03,1.08,1.08,1.05,1.12,1.08,1.04,1.13
+"Seasonal time df = 10",1.06,1.03,1.08,1.09,1.05,1.12,1.1,1.05,1.14
+"Mean temperature included, 3 df",1.02,0.99,1.04,1.05,1.02,1.08,1.04,1,1.09

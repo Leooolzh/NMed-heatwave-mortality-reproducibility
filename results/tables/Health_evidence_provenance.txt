@@ -1,0 +1,3 @@
+Tables S1-S5 reproduce or organize published values from Yang et al. and Chen et al.
+The present repository does not contain the original daily mortality records and does not refit the 31 city-specific models.
+The primary burden calculation uses the non-accidental mortality RR at lag 0-2 and its published 95% confidence limits.
