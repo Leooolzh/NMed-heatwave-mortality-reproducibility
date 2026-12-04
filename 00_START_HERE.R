@@ -10,7 +10,7 @@ rm(list = ls())
 gc()
 
 # ==================== 1. Identify the project root ====================
-# Preferred method: open NCLIMHeatwaveMortalityAttribution.Rproj in RStudio.
+# Preferred method: open NMedHeatwaveMortalityAttribution.Rproj in RStudio.
 # In that case, getwd() should already be the repository root.
 project_dir = normalizePath(getwd(), winslash = "/", mustWork = TRUE)
 
@@ -58,7 +58,7 @@ required_root_files = c(
   "DESCRIPTION",
   "CITATION.cff",
   "LICENSE",
-  "NCLIMHeatwaveMortalityAttribution.Rproj",
+  "NMedHeatwaveMortalityAttribution.Rproj",
   "install_packages.R",
   "run_full_pipeline.R",
   "config/config.R",
